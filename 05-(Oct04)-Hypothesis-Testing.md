@@ -12,13 +12,10 @@ The null hypothesis is a fundamental concept in statistics that represents a def
     - "We reject the null hypothesis with a p-value of abc, meaning we have xyz evidence against the null hypothesis"
 - We do not prove $H_0$ is true, we instead do not have evidence to reject $H_0$
     - "We fail to reject the null hypothesis with a p-value of abc"
-|p-value|Evidence|
-|-|-|
-|$$p > 0.1$$|No evidence against the null hypothesis|
-|$$0.1 \ge p > 0.05$$|Weak evidence against the null hypothesis|
-|$$0.05 \ge p > 0.01$$|Moderate evidence against the null hypothesis|
-|$$0.01 \ge p > 0.001$$|Strong evidence against the null hypothesis|
-|$$0.001 \ge p$$|Very strong evidence against the null hypothesis|
+| Syntax      | Description | Test Text     |
+| :---        |    :----:   |          ---: |
+| Header      | Title       | Here's this   |
+| Paragraph   | Text        | And more      |
 
 
 Steps in Hypothesis Testing
