@@ -1,6 +1,6 @@
 # Hypothesis Testing
 
-Hypothesis testing is a fundamental concept in statistics, used extensively across various fields. It provides a methodical approach to making inferences or decisions about a population based on sample data. In essence, hypothesis testing allows researchers to make probabilistic [statements about](https://github.com/pointOfive/STA130_ChatGPT/wiki/03-Data-Visualization#statistics-estimate-parameters).
+Hypothesis testing is a fundamental concept in statistics, used extensively across various fields. It provides a methodical approach to making inferences or decisions about a population based on sample data. In essence, hypothesis testing allows researchers to make probabilistic statements about [population parameters](https://github.com/pointOfive/STA130_ChatGPT/wiki/03-Data-Visualization#statistics-estimate-parameters).
 
 Introduction to Null Hypothesis
 
