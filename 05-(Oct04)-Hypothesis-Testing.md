@@ -1,10 +1,25 @@
 # Hypothesis Testing
 
-Hypothesis testing is a fundamental concept in statistics, used extensively across various fields. It provides a methodical approach to making inferences or decisions about a population based on sample data. In essence, hypothesis testing allows researchers to make probabilistic statements about [population parameters](https://github.com/pointOfive/STA130_ChatGPT/wiki/03-Data-Visualization#statistics-estimate-parameters).
+Hypothesis testing is a fundamental concept in statistics, used extensively across various fields. It provides a methodical approach to making inferences or decisions about a population based on sample data by determening whether there is enough evidence in a sample of data to infer that a certain condition holds true for the entire population. In essence, hypothesis testing allows researchers to make probabilistic statements about [population parameters](https://github.com/pointOfive/STA130_ChatGPT/wiki/03-Data-Visualization#statistics-estimate-parameters).
 
 Introduction to Null Hypothesis
 
 The null hypothesis is a fundamental concept in statistics that represents a default position that there is no effect or no difference. It is denoted as H₀.
+
+# The meaning of quantificative p-values is actually qualitative...
+
+- We do not prove $H_0$ false, we instead give evidence against the $H_0$
+    - "We reject the null hypothesis with a p-value of abc, meaning we have xyz evidence against the null hypothesis"
+- We do not prove $H_0$ is true, we instead do not have evidence to reject $H_0$
+    - "We fail to reject the null hypothesis with a p-value of abc"
+|p-value|Evidence|
+|-|-|
+|$$p > 0.1$$|No evidence against the null hypothesis|
+|$$0.1 \ge p > 0.05$$|Weak evidence against the null hypothesis|
+|$$0.05 \ge p > 0.01$$|Moderate evidence against the null hypothesis|
+|$$0.01 \ge p > 0.001$$|Strong evidence against the null hypothesis|
+|$$0.001 \ge p$$|Very strong evidence against the null hypothesis|
+
 
 Steps in Hypothesis Testing
 
