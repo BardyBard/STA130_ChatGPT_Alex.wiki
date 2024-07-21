@@ -1,12 +1,12 @@
-# Hypothesis Testing
+# TUT/HW Topics
 
 Hypothesis testing is a fundamental concept in statistics, used extensively across various fields. It provides a methodical approach to making inferences or decisions about a population based on sample data by determening whether there is enough evidence in a sample of data to infer that a certain condition holds true for the entire population. In essence, hypothesis testing allows researchers to make probabilistic statements about [population parameters](https://github.com/pointOfive/STA130_ChatGPT/wiki/03-Data-Visualization#statistics-estimate-parameters).
 
-Introduction to Null Hypothesis
+## Null Hypothesis
 
-The null hypothesis is a fundamental concept in statistics that represents a default position that there is no effect or no difference. It is denoted as H₀.
+The null hypothesis is a fundamental concept in statistics that represents a default position that there is no effect or no difference. It is denoted as H₀. It provides a baseline against which the alternative hypothesis (𝐻1 or 𝐻𝑎) is tested. The null hypothesis is assumed to be true until there is sufficient evidence to suggest otherwise.
 
-# The meaning of quantificative p-values is actually qualitative...
+## The meaning of quantificative p-values is actually qualitative...
 
 - We do not prove $H_0$ false, we instead give evidence against the $H_0$
     - "We reject the null hypothesis with a p-value of abc, meaning we have xyz evidence against the null hypothesis"
