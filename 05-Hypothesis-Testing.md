@@ -8,15 +8,26 @@ TUT/HW Topics
 
 ## Null hypothesis and alternative hypothesis
 
-Hypothesis testing is a fundamental concept in statistics, used extensively across various fields. It provides a methodical approach to making inferences or decisions about a population based on sample data by determining whether there is enough evidence in a sample of data to infer that a certain condition holds true for the entire population. In essence, hypothesis testing allows researchers to make probabilistic statements about [population parameters](https://github.com/pointOfive/STA130_ChatGPT/wiki/03-Data-Visualization#statistics-estimate-parameters).
+Hypothesis testing provides a methodical approach to making inferences or decisions about a population based on sample data by determining whether there is enough evidence in a sample of data to infer that a certain condition holds true for the entire population. In essence, hypothesis testing allows researchers to make probabilistic statements about [population parameters](https://github.com/pointOfive/STA130_ChatGPT/wiki/03-Data-Visualization#statistics-estimate-parameters) without knowing the entire population.
 
-The null hypothesis is a fundamental concept in statistics that represents a default position that there is no effect or no difference. It is denoted as $H_0$. It provides a baseline against which the alternative hypothesis ($H_1$ or $H_a$) is tested. The null hypothesis is assumed to be true until there is sufficient evidence to suggest otherwise.
+* Formulate the Null Hypothesis ($H_0$): This hypothesis states that there is no effect or no difference. It provides a baseline against which the alternative hypothesis ($H_1$ or $H_a$) is tested. The null hypothesis is assumed to be true until there is sufficient evidence to suggest otherwise.
+* Formulate the Alternative Hypothesis (H₁): This hypothesis states that there is an effect or a difference.
+* Collect Data and Perform the Test: Use statistical methods to test the null hypothesis.
+* Make a Decision: Based on the statistical analysis, decide whether to accept or reject the null hypothesis.
 
-Mathematically, if we are comparing the means of two groups, the null hypothesis can be written as:
+**Example**
+
+Suppose we want to test if a coin is fair. Our hypotheses would be:
+
+$H_0$: The coin is fair (i.e., the probability of heads is 0.5).
+$H_1$: The coin is not fair (i.e., the probability of heads is not 0.5).
+We would then flip the coin many times, collect the data, and use a statistical test to determine whether to accept or reject the null hypothesis.
+
+Mathematically, the null hypothesis can be written as:
 ```math
-\Large H_0: \mu_1 = \mu_2
+\Large H_0: p = 0.5
 ```
-Where $\mu_1$ and $\mu_2$ are the population means of the two groups.
+Where $p$ denotes the probability of the coin landing on heads (or tails).
 
 ### Two-sided vs one-sided hypothesis test
 
@@ -24,11 +35,11 @@ The alternative hypothesis can take different forms depending on the research qu
 
 Two-sided (two-tailed): Suggests that there is a difference, but does not specify the direction of the difference. Such as:
 ```math
-\Large H_1: \mu_1 \neq \mu_2
+\Large H_1: p \neq 0.5
 ```
 One-sided (one-tailed): Suggests that there is a difference in a specific direction. Such as:
 ```math
-\Large H_1: \mu_1 > \mu_2 \quad\text{ or }\quad H_1: \mu_1 < \mu_2
+\Large H_1: p > 0.5 \quad\text{ or }\quad H_1: p < 0.5
 ```
 
 
@@ -36,10 +47,15 @@ One-sided (one-tailed): Suggests that there is a difference in a specific direct
 
 _**A p-value is the probability of obtaining test results at least as extreme as the observed data, assuming that the null hypothesis is true.**_
 
-The p-value is a measure of strength of the evidence against $H_0$. The lower the p-value the stronger the evidence against the null hypothesis. We do not prove $H_0$ false, we instead give evidence against the $H_0$. 
-    > "We reject the null hypothesis with a p-value of abc, meaning we have xyz evidence against the null hypothesis"
-We do not prove $H_0$ is true, we instead do not have evidence to reject $H_0$
-    > "We fail to reject the null hypothesis with a p-value of abc"
+The p-value is a measure of strength of the evidence against $H_0$. The lower the p-value the stronger the evidence against the null hypothesis. 
+
+We do not prove $H_0$ false, we instead give evidence against the $H_0$:
+> "We reject the null hypothesis with a p-value of abc, meaning we have xyz evidence against the null hypothesis"
+
+We do not prove $H_0$ is true, we instead do not have evidence to reject $H_0$:
+> "We fail to reject the null hypothesis with a p-value of abc"
+
+A numerical p-value is usually converted to a "qualitative" result:
 
 |p-value|Evidence|
 |-|-|
@@ -49,17 +65,37 @@ We do not prove $H_0$ is true, we instead do not have evidence to reject $H_0$
 |$$0.01 \ge p > 0.001$$|Strong evidence against the null hypothesis|
 |$$0.001 \ge p$$|Very strong evidence against the null hypothesis|
 
+**Example Simulation Code for Simulating a Fair Coin**
 
-Steps in Hypothesis Testing
+```import numpy as np
+import matplotlib.pyplot as plt
+from scipy.stats import binomtest
 
-Formulate the Null Hypothesis (H₀): This hypothesis states that there is no effect or no difference.
-Formulate the Alternative Hypothesis (H₁): This hypothesis states that there is an effect or a difference.
-Collect Data and Perform the Test: Use statistical methods to test the null hypothesis.
-Make a Decision: Based on the statistical analysis, decide whether to accept or reject the null hypothesis.
-Example
+# Parameters
+n_flips = 1000  # Number of coin flips
+p_head = 0.5  # Probability of heads (fair coin)
 
-Suppose we want to test if a coin is fair. Our hypotheses would be:
+# Simulate coin flips
+flips = np.random.binomial(n=1, p=p_head, size=n_flips)
 
-H₀: The coin is fair (i.e., the probability of heads is 0.5).
-H₁: The coin is not fair (i.e., the probability of heads is not 0.5).
-We would then flip the coin many times, collect the data, and use a statistical test to determine whether to accept or reject the null hypothesis.
+# Calculate the number of heads
+num_heads = np.sum(flips)
+
+# Perform binomial test
+result = binomtest(num_heads, n_flips, p=p_head, alternative='two-sided')
+p_value = result.pvalue
+
+# Display results
+print(f"Number of flips: {n_flips}")
+print(f"Number of heads: {num_heads}")
+print(f"Proportion of heads: {num_heads / n_flips:.4f}")
+print(f"P-value: {p_value:.4f}")
+
+# Plot the results
+plt.hist(flips, bins=2, edgecolor='k', alpha=0.7)
+plt.xticks([0, 1], ['Tails', 'Heads'])
+plt.xlabel('Outcome')
+plt.ylabel('Frequency')
+plt.title(f'Coin Flip Simulation (n={n_flips})')
+plt.show()
+```
