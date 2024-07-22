@@ -13,7 +13,9 @@ Hypothesis testing is a fundamental concept in statistics, used extensively acro
 The null hypothesis is a fundamental concept in statistics that represents a default position that there is no effect or no difference. It is denoted as $H_0$. It provides a baseline against which the alternative hypothesis ($H_1$ or $H_a$) is tested. The null hypothesis is assumed to be true until there is sufficient evidence to suggest otherwise.
 
 Mathematically, if we are comparing the means of two groups, the null hypothesis can be written as:
+
 $$ H_0: \mu_1 = \mu_2$$​
+
 Where $\mu_1$ and $\mu_2$ are the population means of the two groups.
 
 ### One-sided vs two-sided hypothesis test
