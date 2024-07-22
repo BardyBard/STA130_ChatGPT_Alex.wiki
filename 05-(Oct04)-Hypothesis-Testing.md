@@ -1,10 +1,18 @@
-# TUT/HW Topics
+TUT/HW Topics
+1. The null hypothesis [and alternative hypothesis]
+2. Hypothesis testing using simulation
+3. P-value
+4. One-sided vs two-sided hypothesis test
 
-Hypothesis testing is a fundamental concept in statistics, used extensively across various fields. It provides a methodical approach to making inferences or decisions about a population based on sample data by determening whether there is enough evidence in a sample of data to infer that a certain condition holds true for the entire population. In essence, hypothesis testing allows researchers to make probabilistic statements about [population parameters](https://github.com/pointOfive/STA130_ChatGPT/wiki/03-Data-Visualization#statistics-estimate-parameters).
+# TUT/HW Topics
 
 ## Null Hypothesis
 
+Hypothesis testing is a fundamental concept in statistics, used extensively across various fields. It provides a methodical approach to making inferences or decisions about a population based on sample data by determining whether there is enough evidence in a sample of data to infer that a certain condition holds true for the entire population. In essence, hypothesis testing allows researchers to make probabilistic statements about [population parameters](https://github.com/pointOfive/STA130_ChatGPT/wiki/03-Data-Visualization#statistics-estimate-parameters).
+
 The null hypothesis is a fundamental concept in statistics that represents a default position that there is no effect or no difference. It is denoted as H₀. It provides a baseline against which the alternative hypothesis (𝐻1 or 𝐻𝑎) is tested. The null hypothesis is assumed to be true until there is sufficient evidence to suggest otherwise.
+
+### One-sided vs two-sided hypothesis test
 
 ## The meaning of quantificative p-values is actually qualitative...
 
