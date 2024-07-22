@@ -24,11 +24,11 @@ The alternative hypothesis can take different forms depending on the research qu
 
 Two-tailed (non-directional): Suggests that there is a difference, but does not specify the direction of the difference. Such as:
 ```math
-H_1: \mu_1 \neq \mu_2
+\Large H_1: \mu_1 \neq \mu_2
 ```
 One-tailed (directional): Suggests that there is a difference in a specific direction. Such as:
 ```math
-H_1: \mu_1 > \mu_2 \text{ or } H_1: \mu_1 < \mu_2
+\Large H_1: \mu_1 > \mu_2 \quad\text{ or }\quad H_1: \mu_1 < \mu_2
 ```
 
 
