@@ -20,7 +20,7 @@ Where $\mu_1$ and $\mu_2$ are the population means of the two groups.
 
 ### Two-sided vs one-sided hypothesis test
 
-The alternative hypothesis can take different forms depending on the research question:
+The alternative hypothesis can take different forms depending on the research question. A two-tailed test is used when we are interested in detecting any significant difference from the null hypothesis, regardless of the direction. This means that we are testing for the possibility of an effect in both directions — either greater than or less than a certain value. A one-tailed test is used when we are specifically interested in detecting an effect in one direction only. This means we have a directional hypothesis and are only looking for evidence of an effect greater than or less than a certain value, not both.
 
 Two-sided (two-tailed): Suggests that there is a difference, but does not specify the direction of the difference. Such as:
 ```math
