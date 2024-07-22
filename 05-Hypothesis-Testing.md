@@ -1,7 +1,16 @@
-TUT/HW Topics
+**TUT/HW Topics**
 1. [The null hypothesis [and alternative hypothesis]](https://github.com/pointOfive/STA130_ChatGPT/wiki/05-Hypothesis-Testing#null-hypothesis)
 2. [P-value](https://github.com/pointOfive/STA130_ChatGPT/wiki/05-Hypothesis-Testing#p-value)
 3. [One-sided vs two-sided hypothesis test](https://github.com/pointOfive/STA130_ChatGPT/wiki/05-Hypothesis-Testing#one-sided-vs-two-sided-hypothesis-test)
+
+**LEC Extensions**
+
+**LEC New Topics**
+1. Qualitative interpretation of p-value
+
+**Out of Scope**
+1. Material covered in future weeks
+2. Anything not substantively addressed above...
 
 # TUT/HW Topics
 
@@ -54,16 +63,6 @@ We do not prove $H_0$ false, we instead give evidence against the $H_0$:
 We do not prove $H_0$ is true, we instead do not have evidence to reject $H_0$:
 > "We fail to reject the null hypothesis with a p-value of abc"
 
-A numerical p-value is usually converted to a "qualitative" result:
-
-|p-value|Evidence|
-|-|-|
-|$$p > 0.1$$|No evidence against the null hypothesis|
-|$$0.1 \ge p > 0.05$$|Weak evidence against the null hypothesis|
-|$$0.05 \ge p > 0.01$$|Moderate evidence against the null hypothesis|
-|$$0.01 \ge p > 0.001$$|Strong evidence against the null hypothesis|
-|$$0.001 \ge p$$|Very strong evidence against the null hypothesis|
-
 **Example Simulation Code for Simulating a Fair Coin**
 
 ```import numpy as np
@@ -98,3 +97,18 @@ plt.ylabel('Frequency')
 plt.title(f'Coin Flip Simulation (n={n_flips})')
 plt.show()
 ```
+
+# LEC Extensions
+
+# LEC New Topics
+
+## Qualitative interpretation of p-value
+A numerical p-value is usually converted to a "qualitative" result. In practical terms, decisions often need to be made in a straightforward, binary manner (e.g., accept or reject the null hypothesis). By setting a significance level (commonly $\alpha = 0.05$), researchers can make a clear decision based on whether the p-value is below or above this threshold.
+
+|p-value|Evidence|
+|-|-|
+|$$p > 0.1$$|No evidence against the null hypothesis|
+|$$0.1 \ge p > 0.05$$|Weak evidence against the null hypothesis|
+|$$0.05 \ge p > 0.01$$|Moderate evidence against the null hypothesis|
+|$$0.01 \ge p > 0.001$$|Strong evidence against the null hypothesis|
+|$$0.001 \ge p$$|Very strong evidence against the null hypothesis|
