@@ -1,8 +1,7 @@
 TUT/HW Topics
-1. [The null hypothesis [and alternative hypothesis]](https://github.com/BardyBard/STA130_ChatGPT/wiki/05-Hypothesis-Testing#null-hypothesis)
-2. [Hypothesis testing using simulation](https://github.com/BardyBard/STA130_ChatGPT/wiki/05-Hypothesis-Testing#one-sided-vs-two-sided-hypothesis-test)
-3. P-value
-4. One-sided vs two-sided hypothesis test
+1. [The null hypothesis [and alternative hypothesis]](https://github.com/pointOfive/STA130_ChatGPT/wiki/05-Hypothesis-Testing#null-hypothesis)
+2. [P-value](https://github.com/pointOfive/STA130_ChatGPT/wiki/05-Hypothesis-Testing#p-value)
+3. [One-sided vs two-sided hypothesis test](https://github.com/pointOfive/STA130_ChatGPT/wiki/05-Hypothesis-Testing#one-sided-vs-two-sided-hypothesis-test)
 
 # TUT/HW Topics
 
