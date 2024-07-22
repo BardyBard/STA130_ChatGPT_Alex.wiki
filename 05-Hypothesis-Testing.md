@@ -10,11 +10,11 @@ TUT/HW Topics
 
 Hypothesis testing is a fundamental concept in statistics, used extensively across various fields. It provides a methodical approach to making inferences or decisions about a population based on sample data by determining whether there is enough evidence in a sample of data to infer that a certain condition holds true for the entire population. In essence, hypothesis testing allows researchers to make probabilistic statements about [population parameters](https://github.com/pointOfive/STA130_ChatGPT/wiki/03-Data-Visualization#statistics-estimate-parameters).
 
-The null hypothesis is a fundamental concept in statistics that represents a default position that there is no effect or no difference. It is denoted as H₀. It provides a baseline against which the alternative hypothesis ($H_1$ or $H_a$) is tested. The null hypothesis is assumed to be true until there is sufficient evidence to suggest otherwise.
+The null hypothesis is a fundamental concept in statistics that represents a default position that there is no effect or no difference. It is denoted as $H_0$. It provides a baseline against which the alternative hypothesis ($H_1$ or $H_a$) is tested. The null hypothesis is assumed to be true until there is sufficient evidence to suggest otherwise.
 
-Mathematically, if we are studying the effect of a vaccine, we can write:
-$\Large H_0: \text{The vaccine has no effect }\textbf{[on average]}\text{ on patient health}\\
-\Large H_1: H_0 \text{ is false}$
+Mathematically, if we are comparing the means of two groups, the null hypothesis can be written as:
+$$ H_0: \mu_1 = \mu_2$$​
+Where $\mu_1$ and $\mu_2$ are the population means of the two groups.
 
 ### One-sided vs two-sided hypothesis test
 
