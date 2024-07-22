@@ -34,7 +34,9 @@ One-sided (one-tailed): Suggests that there is a difference in a specific direct
 
 ## P-value
 
-> **A p-value is the probability of obtaining test results at least as extreme as the observed data, assuming that the null hypothesis is true.**
+```HTML
+<mark>A p-value is the probability of obtaining test results at least as extreme as the observed data, assuming that the null hypothesis is true.</mark>
+```
 - We do not prove $H_0$ false, we instead give evidence against the $H_0$
     - "We reject the null hypothesis with a p-value of abc, meaning we have xyz evidence against the null hypothesis"
 - We do not prove $H_0$ is true, we instead do not have evidence to reject $H_0$
