@@ -14,7 +14,7 @@ The null hypothesis is a fundamental concept in statistics that represents a def
 
 Mathematically, if we are comparing the means of two groups, the null hypothesis can be written as:
 ```math
-H_0: \mu_1 = \mu_2
+\Large H_0: \mu_1 = \mu_2
 ```
 Where $\mu_1$ and $\mu_2$ are the population means of the two groups.
 
