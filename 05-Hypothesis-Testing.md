@@ -13,14 +13,24 @@ Hypothesis testing is a fundamental concept in statistics, used extensively acro
 The null hypothesis is a fundamental concept in statistics that represents a default position that there is no effect or no difference. It is denoted as $H_0$. It provides a baseline against which the alternative hypothesis ($H_1$ or $H_a$) is tested. The null hypothesis is assumed to be true until there is sufficient evidence to suggest otherwise.
 
 Mathematically, if we are comparing the means of two groups, the null hypothesis can be written as:
-
 ```math
 H_0: \mu_1 = \mu_2
 ```
-
 Where $\mu_1$ and $\mu_2$ are the population means of the two groups.
 
 ### One-sided vs two-sided hypothesis test
+
+The alternative hypothesis can take different forms depending on the research question:
+
+Two-tailed (non-directional): Suggests that there is a difference, but does not specify the direction of the difference. Such as:
+```math
+H_1: \mu_1 \neq \mu_2
+```
+One-tailed (directional): Suggests that there is a difference in a specific direction. Such as:
+```math
+H_1: \mu_1 > \mu_2 \text{ or } H_1: \mu_1 < \mu_2
+```
+
 
 ## The meaning of quantificative p-values is actually qualitative...
 
